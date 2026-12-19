@@ -4,7 +4,7 @@ Computer Engineering student at Düzce University. I work with Python on machine
 
 ### Projects
 
-**[review-bench](https://github.com/serdarakbay/review-bench)** (Relate by Neo4j Hackathon, solo): Which LLM should review this code? Claude, Gemini and Qwen reviewed 1,009 code samples (16k logged calls, manually adjudicated); all 15,283 reviews live in a Relate graph that routes new code to the reviewer that caught similar bugs: same F1 as the best single reviewer at half the cost. Pre-commit hook and MCP server included.
+**[review-bench](https://github.com/serdarakbay/review-bench)**: Which LLM should review this code? Claude, Gemini and Qwen reviewed 1,009 code samples (16k logged calls, manually adjudicated); all 15,283 reviews live in a Relate graph that routes new code to the reviewer that caught similar bugs: same F1 as the best single reviewer at half the cost. Pre-commit hook and MCP server included.
 
 **[Kaggle Playground S6E10](https://github.com/serdarakbay/kaggle-s6e10-airline-satisfaction)**: Airline satisfaction prediction. Feature engineering, LightGBM / XGBoost / CatBoost and a logistic regression stack with nested CV. Private AUC 0.96238, 178th of 3748 (top 5%).
 
